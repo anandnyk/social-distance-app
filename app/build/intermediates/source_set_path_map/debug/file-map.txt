@@ -1,0 +1,7 @@
+com.yourname.socialdistance.app-pngs-0 /workspaces/social-distance-app/app/build/generated/res/pngs/debug
+com.yourname.socialdistance.app-resValues-1 /workspaces/social-distance-app/app/build/generated/res/resValues/debug
+com.yourname.socialdistance.app-packageDebugResources-2 /workspaces/social-distance-app/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.yourname.socialdistance.app-packageDebugResources-3 /workspaces/social-distance-app/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.yourname.socialdistance.app-merged_res-4 /workspaces/social-distance-app/app/build/intermediates/merged_res/debug
+com.yourname.socialdistance.app-debug-5 /workspaces/social-distance-app/app/src/debug/res
+com.yourname.socialdistance.app-main-6 /workspaces/social-distance-app/app/src/main/res

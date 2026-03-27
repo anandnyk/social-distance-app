@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.4/com.yourname.socialdistance.app-merged_res-4:/layout_activity_block.xml.flat",
+        "source": "/home/codespace/.gradle/daemon/8.4/com.yourname.socialdistance.app-main-6:/layout/activity_block.xml"
+    },
+    {
+        "merged": "com.yourname.socialdistance.app-merged_res-4:/layout_activity_block.xml.flat",
+        "source": "com.yourname.socialdistance.app-main-6:/layout/activity_block.xml"
+    },
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.4/com.yourname.socialdistance.app-merged_res-4:/xml_accessibility_service_config.xml.flat",
+        "source": "/home/codespace/.gradle/daemon/8.4/com.yourname.socialdistance.app-main-6:/xml/accessibility_service_config.xml"
+    }
+]

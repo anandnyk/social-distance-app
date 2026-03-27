@@ -1,0 +1,7 @@
+R_DEF: Internal format may change without notice
+local
+color brand_main
+color white
+layout activity_block
+string app_name
+xml accessibility_service_config

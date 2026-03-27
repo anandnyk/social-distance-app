@@ -1,0 +1,76 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:2:1-35:12
+INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:2:1-35:12
+INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:2:1-35:12
+INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:2:1-35:12
+	package
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:3:5-42
+		INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:5:5-78
+	android:name
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:5:22-75
+application
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:7:5-34:19
+INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:7:5-34:19
+	android:extractNativeLibs
+		INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:9:9-40
+	android:allowBackup
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:10:9-67
+activity#com.yourname.socialdistance.BlockActivity
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:12:9-20:20
+	android:excludeFromRecents
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:14:13-46
+	android:exported
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:15:13-36
+	android:name
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:13:13-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:16:13-19:29
+action#android.intent.action.MAIN
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:17:17-69
+	android:name
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:17:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:18:17-77
+	android:name
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:18:27-74
+service#com.yourname.socialdistance.ZenBlockerService
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:22:9-32:19
+	android:exported
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:25:13-36
+	android:permission
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:24:13-79
+	android:name
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:23:13-46
+intent-filter#action:name:android.view.accessibility.AccessibilityService
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:26:13-28:29
+action#android.view.accessibility.AccessibilityService
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:27:17-90
+	android:name
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:27:25-87
+meta-data#android.view.accessibility
+ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:29:13-31:72
+	android:resource
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:31:17-69
+	android:name
+		ADDED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml:30:17-58
+uses-sdk
+INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml
+INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /workspaces/social-distance-app/app/src/main/AndroidManifest.xml

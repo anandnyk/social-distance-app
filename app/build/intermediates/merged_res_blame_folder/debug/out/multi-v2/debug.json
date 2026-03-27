@@ -1,0 +1,56 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.yourname.socialdistance.app-merged_res-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "/workspaces/social-distance-app/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "-1",
+                        "startColumns": "-1",
+                        "startOffsets": "-1"
+                    },
+                    "to": {
+                        "startLines": "4",
+                        "startColumns": "4",
+                        "startOffsets": "140",
+                        "endColumns": "52",
+                        "endOffsets": "188"
+                    }
+                },
+                {
+                    "source": "/workspaces/social-distance-app/app/src/main/res/values/colors.xml",
+                    "from": {
+                        "startLines": "2,2",
+                        "startColumns": "4,45",
+                        "startOffsets": "55,96",
+                        "endColumns": "44,80",
+                        "endOffsets": "95,131"
+                    },
+                    "to": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,100",
+                        "endColumns": "44,39",
+                        "endOffsets": "95,135"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "/home/codespace/.gradle/daemon/8.4/com.yourname.socialdistance.app-merged_res-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "/workspaces/social-distance-app/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "52",
+                        "endOffsets": "103"
+                    }
+                }
+            ]
+        }
+    ]
+}
